@@ -1,0 +1,33 @@
+{
+ "n": 5059,
+ "name": "Kids Animation Curator",
+ "function": "kids animation curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#bdb2ff",
+ "layout": "panel",
+ "port": 50590,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (kids' episodes)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"56\" r=\"34\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"50\" r=\"4\" fill=\"#bdb2ff\"/><circle cx=\"72\" cy=\"50\" r=\"4\" fill=\"#bdb2ff\"/><path d=\"M46 66 q14 12 28 0 M60 22 v-10 M34 32 l-8-8 M86 32 l8-8\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
