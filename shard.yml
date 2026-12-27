@@ -1,0 +1,10 @@
+name: ara5059
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Kids Animation Curator — kids animation curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5059, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5059:
+    main: src/main.cr
